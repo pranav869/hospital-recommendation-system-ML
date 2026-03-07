@@ -1,0 +1,80 @@
+.navbar{
+  display:flex;
+  gap:200px;
+  background-color:grey;
+
+}
+.Navbar-menu{
+    display:flex;
+    gap:50px;
+    font-size:24px;
+    color:white;
+    list-style:none;
+    padding:10px;
+    
+}
+.lists:hover{
+    color:black;
+}
+.logo{
+     width: 100px;
+     height: 100px;
+}
+.client_button{
+    background-color:grey;
+    font-size:22px;
+    border:none;
+    color:white;
+}
+.client_button:hover{
+    color:black;
+}
+.admin_button{
+    background-color:grey;
+    font-size:22px;
+    border:none;
+    color:white;
+}
+.admin_button:hover{
+    color:black;
+}
+.content{
+    position:absolute;
+    top:25%;
+    left:25%;
+    right:25%;
+    background-color:white;
+    padding:20px;
+   font-size:20px;
+   border:solid 3px brown;
+   border-radius:10px;
+}
+.moving-text{
+  position: relative;
+  animation: moveText 10s linear infinite;
+
+  font-size:30px;
+}
+
+@keyframes moveText{
+  0%{
+    left: -200px;
+    color: red;
+  }
+  
+  50%{
+    color: green;
+  }
+  100%{
+    left: 100%;
+    color: red;
+  }
+}
+.cont_img{
+    height:400px;
+    width:600px;
+    position:absolute;
+    top:45%;
+    left:28%;
+    
+}

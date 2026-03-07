@@ -1,0 +1,180 @@
+
+div[style] {
+  position: fixed;
+  inset: 0;
+  padding: 0 !important;
+  background: beige;
+  overflow: auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+div[style] > .Navbar-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 270px;
+  height: 100vh;
+  margin: 0;
+  padding: 34px 20px 24px;
+  list-style: none;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 8px;
+  background: #3f2a17;
+  border-right: 1px solid #233455;
+  box-shadow: 6px 0 22px rgba(12, 22, 40, 0.22);
+}
+
+div[style] > .Navbar-menu::before {
+  content: "Menu";
+  display: block;
+  margin: 0 0 14px;
+  padding: 0 2px 14px;
+  border-bottom: 1px solid #304364;
+  color: #f3f6fc;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+div[style] > .Navbar-menu > .lists {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  color: #dbe5f7;
+  font-size: 17px;
+  font-weight: 500;
+  text-align: left !important;
+  letter-spacing: 0.1px;
+  background: transparent;
+  border: 1px solid transparent;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+div[style] > .Navbar-menu > .lists:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+}
+
+div[style] > .Navbar-menu > .lists:first-child {
+  margin-top: 8px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+div[style]::before {
+  
+  left: 310px;
+  top: 50px;
+  white-space: pre-line;
+  color: #0f1b33;
+  font-weight: 800;
+  font-size: 27px;
+  line-height: 1.35;
+}
+
+
+@media (max-width: 980px) {
+  div[style] > .Navbar-menu {
+    width: 220px;
+    padding: 24px 14px;
+  }
+
+  div[style] > .Navbar-menu > .lists {
+    font-size: 17px;
+  }
+
+  div[style] > .Navbar-menu::before {
+    font-size: 20px;
+  }
+
+  div[style]::before {
+    left: 246px;
+    right: 18px;
+    font-size: 20px;
+  }
+
+  div[style]::after {
+    left: 246px;
+    right: 18px;
+    top: 156px;
+    height: 460px;
+  }
+}
+
+@media (max-width: 720px) {
+  div[style] {
+    position: static;
+  }
+
+  div[style] > .Navbar-menu {
+    position: static;
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-radius: 0 0 16px 16px;
+  }
+
+  div[style]::before,
+  div[style]::after {
+    display: none;
+  }
+}
+.texts{
+    position:absolute;
+    left:25%;
+    top:140px;
+    color:rgb(62, 62, 202);
+    background-color:white;
+    border-radius:10px;
+    padding:10px;
+   
+}
+.welcome{
+  position:absolute;
+  left:50%;
+  background-color:grey;
+  padding:10px;
+  color:white;
+  font-size:15px;
+  text-align:center;
+  left:10px;
+  right:0%;
+}
+.button{
+   position:absolute;
+
+  padding: 10px 20px;
+  background-color:red;
+  color:white;
+  
+  border:2px white;
+  border-radius:10px;
+  top: 20px;
+  left: 20px;
+}
+.logout{
+  background-color:red;
+  color:white;
+  border:solid white;
+  border-radius:10px;
+  padding: 10px 20px;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+.menu_buttons{
+  background-color:#3f2a17;
+  color:white;
+  font-size: 17px;
+  border:transparent;
+}
+.go_back{
+  color:white;
+  background-color:#3f2a17;
+  border:none;
+  font-size:18px;
+}
